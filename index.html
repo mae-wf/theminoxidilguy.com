@@ -15,7 +15,7 @@
       --card-hover: #1e1e23;
       --border: #27272d;
       --accent: #f59e0b;
-      --accent-glow: rgba(245, 158, 11, 0.14);
+      --accent-glow: rgba(245, 158, 11, 0.22);
       --text: #f4f4f6;
       --muted: #9ca3af;
     }
@@ -33,7 +33,7 @@
       min-height: 100dvh;
       display: flex;
       justify-content: center;
-      padding: 48px 18px 40px;
+      padding: 44px 18px 40px;
       -webkit-font-smoothing: antialiased;
     }
 
@@ -46,18 +46,25 @@
     }
 
     .avatar {
-      width: 88px;
-      height: 88px;
+      width: 136px;
+      height: 136px;
       border-radius: 50%;
-      background: linear-gradient(145deg, #1f1c16, #121214);
-      border: 2px solid var(--accent);
-      box-shadow: 0 0 28px var(--accent-glow);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 36px;
+      overflow: hidden;
+      border: 2.5px solid var(--accent);
+      box-shadow: 0 0 32px var(--accent-glow);
       margin-bottom: 16px;
-      user-select: none;
+      background: #121214;
+      flex-shrink: 0;
+    }
+
+    .avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 18%;
+      transform: scale(1.22);
+      transform-origin: center 14%;
+      display: block;
     }
 
     h1 {
@@ -174,7 +181,9 @@
 </head>
 <body>
   <main class="container">
-    <div class="avatar" aria-hidden="true">🐯</div>
+    <div class="avatar">
+      <img src="Screenshot_20261208_111712_Gallery.jpg" alt="The Minoxidil Guy" />
+    </div>
     <h1>The Minoxidil Guy</h1>
     <p class="handle">@theminoxidilguy</p>
     <p class="bio">Beard growth protocols, 1-on-1 consultations &amp; performance optimization.</p>
